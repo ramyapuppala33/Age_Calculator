@@ -1,0 +1,64 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4203a9, #90bafc);
+    color: white;
+    padding: 10px;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 600px;
+    margin: 10% auto;
+}
+
+.calculator h1 {
+    font-size: 60px;
+    margin-bottom: 30px;
+}
+
+.input-box {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.input-box input {
+    flex: 1;
+    padding: 14px 20px;
+    border: 0;
+    outline: 0;
+    border-radius: 5px;
+    font-size: 18px;
+    position: relative;
+}
+
+.input-box button {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    background: #ffff76;
+    color: #333;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.input-box button:hover {
+    background: #ffe94d;
+}
+
+.input-box input::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    background-position: right;
+    background-size: 20px;
+}
